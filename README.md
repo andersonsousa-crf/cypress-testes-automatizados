@@ -57,7 +57,7 @@ Também foram utilizados comandos personalizados do Cypress para otimizar açõe
 **1. Clonar o repositório**
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/andersonsousa-crf/cypress-testes-automatizados
 ```
 
 **2. Acessar a pasta**
