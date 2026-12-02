@@ -1,0 +1,12 @@
+# Dependências do projeto
+node_modules/
+
+# Resultados dos testes Cypress
+cypress/videos/
+cypress/screenshots/
+
+# Arquivos com variáveis de ambiente e credenciais
+cypress.env.json
+.env
+.env.*
+!.env.example
